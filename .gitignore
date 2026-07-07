@@ -1,0 +1,35 @@
+# macOS
+.DS_Store
+
+# Lake build artifacts
+/.lake
+/.proof-audit-tools
+
+# Editor / IDE
+.vscode/
+
+# Claude Code local settings
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+
+# WIP / scratch files
+results.tsv
+run.log
+
+# Old proof (not part of main project)
+QuantitativePR_Old/
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.synctex(busy)

@@ -1,0 +1,9 @@
+{
+  "challenge_module": "QuantitativePR.Comparator.Challenge",
+  "solution_module": "QuantitativePR.Comparator.Solution",
+  "theorem_names": [
+    "quantitative_stable_phase_retrieval_L2"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "enable_nanoda": false
+}
